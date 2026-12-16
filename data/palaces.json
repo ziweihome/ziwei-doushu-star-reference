@@ -1,0 +1,14 @@
+[
+  { "index": 1, "id": "ming", "zhHant": "命宮", "ja": "命宮", "en": "Life Palace" },
+  { "index": 2, "id": "xiongdi", "zhHant": "兄弟宮", "ja": "兄弟宮", "en": "Siblings Palace" },
+  { "index": 3, "id": "fuqi", "zhHant": "夫妻宮", "ja": "夫妻宮", "en": "Spouse Palace" },
+  { "index": 4, "id": "zinv", "zhHant": "子女宮", "ja": "子女宮", "en": "Children Palace" },
+  { "index": 5, "id": "caibo", "zhHant": "財帛宮", "ja": "財帛宮", "en": "Wealth Palace" },
+  { "index": 6, "id": "jie", "zhHant": "疾厄宮", "ja": "疾厄宮", "en": "Health Palace" },
+  { "index": 7, "id": "qianyi", "zhHant": "遷移宮", "ja": "遷移宮", "en": "Travel Palace" },
+  { "index": 8, "id": "puyi", "zhHant": "交友宮", "ja": "奴僕宮", "en": "Friends Palace" },
+  { "index": 9, "id": "guanlu", "zhHant": "官祿宮", "ja": "官禄宮", "en": "Career Palace" },
+  { "index": 10, "id": "tianzhai", "zhHant": "田宅宮", "ja": "田宅宮", "en": "Property Palace" },
+  { "index": 11, "id": "fude", "zhHant": "福德宮", "ja": "福徳宮", "en": "Fortune Palace" },
+  { "index": 12, "id": "fumu", "zhHant": "父母宮", "ja": "父母宮", "en": "Parents Palace" }
+]

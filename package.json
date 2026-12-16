@@ -1,0 +1,11 @@
+{
+  "name": "ziwei-doushu-star-reference",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Structured JSON datasets and lookup helpers for Ziwei Doushu 14 Major Stars, 12 Palaces, and Ten-Stem Four Transformations (zh-Hant / ja / en).",
+  "homepage": "https://ziweihome.com/zh-hant",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test"
+  }
+}

@@ -1,0 +1,16 @@
+[
+  { "id": "ziwei", "zhHant": "紫微", "ja": "紫微", "en": "Zi Wei (Emperor)", "group": "北斗", "element": "陰土" },
+  { "id": "tianji", "zhHant": "天機", "ja": "天機", "en": "Tian Ji (Advisor)", "group": "南斗", "element": "陰木" },
+  { "id": "taiyang", "zhHant": "太陽", "ja": "太陽", "en": "Tai Yang (Sun)", "group": "中天", "element": "陽火" },
+  { "id": "wuqu", "zhHant": "武曲", "ja": "武曲", "en": "Wu Qu (Finance)", "group": "北斗", "element": "陰金" },
+  { "id": "tiantong", "zhHant": "天同", "ja": "天同", "en": "Tian Tong (Harmony)", "group": "南斗", "element": "陽水" },
+  { "id": "lianzhen", "zhHant": "廉貞", "ja": "廉貞", "en": "Lian Zhen (Discipline)", "group": "北斗", "element": "陰火" },
+  { "id": "tianfu", "zhHant": "天府", "ja": "天府", "en": "Tian Fu (Treasury)", "group": "南斗", "element": "陽土" },
+  { "id": "taiyin", "zhHant": "太陰", "ja": "太陰", "en": "Tai Yin (Moon)", "group": "中天", "element": "陰水" },
+  { "id": "tanlang", "zhHant": "貪狼", "ja": "貪狼", "en": "Tan Lang (Desire)", "group": "北斗", "element": "陽木陰水" },
+  { "id": "jumen", "zhHant": "巨門", "ja": "巨門", "en": "Ju Men (Inquiry)", "group": "北斗", "element": "陰水" },
+  { "id": "tianxiang", "zhHant": "天相", "ja": "天相", "en": "Tian Xiang (Seal)", "group": "南斗", "element": "陽水" },
+  { "id": "tianliang", "zhHant": "天梁", "ja": "天梁", "en": "Tian Liang (Shelter)", "group": "南斗", "element": "陽土" },
+  { "id": "qisha", "zhHant": "七殺", "ja": "七殺", "en": "Qi Sha (General)", "group": "南斗", "element": "陰金陽火" },
+  { "id": "pojun", "zhHant": "破軍", "ja": "破軍", "en": "Po Jun (Pioneer)", "group": "北斗", "element": "陰水" }
+]
