@@ -4,6 +4,26 @@
   "type": "module",
   "description": "Structured JSON datasets and lookup helpers for Ziwei Doushu 14 Major Stars, 12 Palaces, and Ten-Stem Four Transformations (zh-Hant / ja / en).",
   "homepage": "https://ziweihome.com/zh-hant",
+  "main": "./src/index.mjs",
+  "exports": {
+    ".": "./src/index.mjs",
+    "./major-stars": "./data/major-stars.json",
+    "./palaces": "./data/palaces.json",
+    "./four-transformations": "./data/four-transformations.json"
+  },
+  "keywords": [
+    "ziwei-doushu",
+    "ziwei",
+    "chinese-astrology",
+    "purple-star-astrology",
+    "four-transformations",
+    "palaces",
+    "major-stars"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ziweihome/ziwei-doushu-star-reference.git"
+  },
   "license": "MIT",
   "scripts": {
     "test": "node --test"
